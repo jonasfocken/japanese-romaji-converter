@@ -24,7 +24,7 @@ python -m venv .venv
 .venv\Scripts\activate
 
 # Defaut install with unidic-lite
-pip install -e .
+pip install -e ".[lite]"
 
 # Install with unidic
 pip install -e ".[full]"

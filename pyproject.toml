@@ -8,8 +8,9 @@ version = "1.0.0"
 description = "Help scripts for japanese to romaji conversion"
 requires-python = ">=3.12"
 dependencies = [
-    "fugashi[unidic-lite]"
+    fugashi
 ]
 
 [project.optional-dependencies]
-full = ["fugashi[unidic]"]
+lite = ["unidic-lite"]
+full = ["unidic"]
